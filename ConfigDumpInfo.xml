@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Номенклатура" id="1682400c-a2b5-438d-8255-adf83fa7d706" configVersion="057e236285da6f4ba34b330a082bb7f500000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.АртикулFBO" id="9fd6006e-5047-498f-91a2-edd0fe655b7d"/>
+		</Metadata>
+		<Metadata name="CommonModule.ИнтеграцияМаркетплейсы" id="0d59a12d-4575-4611-ab36-b18a73d4ad06" configVersion="4fc157ca2f109349975fe231eb885d5900000000"/>
+		<Metadata name="CommonModule.ИнтеграцияМаркетплейсы.Module" id="0d59a12d-4575-4611-ab36-b18a73d4ad06.0" configVersion="ce7468f0e4e5334bad2a6a545365f89800000000"/>
+		<Metadata name="Configuration.Конфигурация" id="dca3eb1a-c8dc-4108-837c-3b2a07ed75fa" configVersion="bc8589eb6a43da48987ad3e8c66be5f300000000"/>
+		<Metadata name="Document.ЗаказПокупателя" id="c1d36ef0-c376-4693-ad91-6295e4651370" configVersion="02af4a69e6902d42b34179e3bf0b855700000000">
+			<Metadata name="Document.ЗаказПокупателя.TabularSection.Товары" id="1d8c16aa-3132-4e86-aaa7-ad594c34cf5d"/>
+			<Metadata name="Document.ЗаказПокупателя.TabularSection.Товары.Attribute.Количество" id="72c77fde-2a8a-477f-8c5d-686c7d1b3ae1"/>
+			<Metadata name="Document.ЗаказПокупателя.TabularSection.Товары.Attribute.Товар" id="835f6fde-fd3b-47a5-bd72-c334676de044"/>
+			<Metadata name="Document.ЗаказПокупателя.TabularSection.Товары.Attribute.Цена" id="8accb294-843d-41ba-bb1e-9a504b035ee5"/>
+		</Metadata>
+		<Metadata name="HTTPService.MarketplaceAPI" id="99e2c560-1890-4274-9bae-d1b999e5f83a" configVersion="fbff95f05920274db213d6b42f48aad100000000">
+			<Metadata name="HTTPService.MarketplaceAPI.URLTemplate.НовыйЗаказ.Method.PostOrder" id="0cd9a7a2-14db-484f-8e46-a0238c50ef37"/>
+			<Metadata name="HTTPService.MarketplaceAPI.URLTemplate.НовыйЗаказ" id="546e2b36-1ec4-487f-a6e7-f0510862f386"/>
+		</Metadata>
+		<Metadata name="HTTPService.MarketplaceAPI.Module" id="99e2c560-1890-4274-9bae-d1b999e5f83a.0" configVersion="a4451ce546977c47b03aae007007462700000000"/>
+		<Metadata name="Language.Русский" id="6725e47b-9e34-41dd-a2a2-8dba48304f13" configVersion="b24bd31f2585c74aa06ff0df93760fd100000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
